@@ -9,6 +9,8 @@
 >
 > Full list: [docs/limitations.md](docs/limitations.md).
 
+![Monitoring on real data: score drift (PSI) by year and calibration by year](reports/figures/monitoring.png)
+
 ## Why it's different
 
 LLMs make up numbers. Here the LLM **never types a digit**. It writes sentences with placeholders (`{{F:pd_fin}}`, `{{C:c_debt}}`) that point to a **fact ledger** built by deterministic tools. A **verifier** with 12 checks sits on the only path to the user. Anything that fails is retried with the verifier's findings (up to twice), then replaced by a deterministic template memo.
