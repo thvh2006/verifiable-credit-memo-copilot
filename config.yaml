@@ -63,7 +63,8 @@ policy_qa:   # v8 (docs/v8_structured_lookup.md): numeric questions answered fro
 
 macro:   # v6 (docs/v6_macro_and_stress.md); FRED refuses scripted downloads, so oil comes from the EIA mirror below
   oil:
-    url: https://raw.githubusercontent.com/datasets/oil-prices/main/data/wti-monthly.csv
+    # pinned to a commit: the mirror appends a row every month, which would break the checksum
+    url: https://raw.githubusercontent.com/datasets/oil-prices/b84a55d6b0bdbd805737f59588b54093c825f8cf/data/wti-monthly.csv
     file: macro/wti-monthly.csv
     sha256: 439f4f5c5fc9723fb81be4f467e15ecff0bbb06f35163fe2e31df81409659f48
   sector_min_firms: 30
